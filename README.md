@@ -14,7 +14,7 @@ Grab the latest release for your platform:
 
 | Platform | File | Size |
 |----------|------|------|
-| **Windows 10 / 11** (x64 — Intel & AMD) | [ThinkSkip_1.0.0_x64-setup.exe](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip_1.0.0_x64-setup.exe) *(recommended)* <br> or [ThinkSkip_1.0.0_x64_en-US.msi](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip_1.0.0_x64_en-US.msi) *(for IT/GPO deployment)* | ~5 MB |
+| **Windows 10 / 11** (x64 — Intel & AMD) | [ThinkSkip_1.0.0_x64-setup.exe](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip_1.0.0_x64-setup.exe) | ~5 MB |
 | **macOS** (Apple Silicon) | [ThinkSkip_1.0.0_aarch64.dmg](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip_1.0.0_aarch64.dmg) | ~7 MB |
 | **Android** (phone / Google TV / Android TV) | [ThinkSkip-1.0.0.apk](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip-1.0.0.apk) | ~98 MB |
 
