@@ -633,7 +633,7 @@
         function assetMatching(regex) {
           return assets.find(function (a) { return regex.test(a.name); });
         }
-        var win = assetMatching(/\.msi$/i);
+        var win = assetMatching(/-setup\.exe$/i) || assetMatching(/\.msi$/i);
         var mac = assetMatching(/aarch64\.dmg$/i) || assetMatching(/\.dmg$/i);
         var apk = assetMatching(/\.apk$/i);
 
