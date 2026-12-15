@@ -18,7 +18,7 @@ Grab the latest release for your platform:
 | **macOS** (Apple Silicon) | [ThinkSkip_1.0.0_aarch64.dmg](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/download/v1.0.0/ThinkSkip_1.0.0_aarch64.dmg) *(v1.0.0 — v1.0.1 build coming soon)* | ~7 MB |
 | **Android** (phone / Google TV / Android TV) | [ThinkSkip-1.0.1.apk](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest/download/ThinkSkip-1.0.1.apk) | ~98 MB |
 
-Always current: **[/releases/latest](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest)** · Full version table with SHA-256 hashes: **[DOWNLOAD.md](DOWNLOAD.md)**
+Always current: **[/releases/latest](https://github.com/thinkbot-ai/thinkskip-autopilot/releases/latest)** · All platforms + older versions: **[DOWNLOAD.md](DOWNLOAD.md)**
 
 ---
 
